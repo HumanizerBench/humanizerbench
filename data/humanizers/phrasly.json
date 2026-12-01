@@ -23,6 +23,27 @@
       }
     },
     {
+      "cycle": "December 2026",
+      "composite": 61.78,
+      "bypass_rate": 0.8549,
+      "detector_breakdown": {
+        "gptzero": 0.994,
+        "pangram": 1,
+        "winston": 1,
+        "zerogpt": 0.2406,
+        "copyleaks": 1,
+        "originality": 0.8947
+      },
+      "category_breakdown": {
+        "blog_post": 0.8392,
+        "news_article": 0.8466,
+        "academic_essay": 0.8983,
+        "marketing_copy": 0.8351,
+        "discussion_board": 0.8239,
+        "application_essay": 0.8666
+      }
+    },
+    {
       "cycle": "July 2026",
       "composite": 61.47,
       "bypass_rate": 0.7336,

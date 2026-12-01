@@ -3,26 +3,27 @@
 **The best AI humanizers, ranked by a monthly benchmark.** HumanizerBench measures how well each AI humanizer bypasses the major AI detectors (GPTZero, Originality.ai, Copyleaks, Winston AI, and ZeroGPT) while preserving the original meaning and readability. We pay for every tool ourselves and run each one by hand on the most undetectable setting it advertises; there are no affiliate deals and no vendor-supplied numbers. Every input, every humanized output, every detector verdict, and the scoring code itself is published in this repository, so anyone can reproduce the rankings from scratch.
 
 <!-- RANKINGS:START -->
-## 🏆 Best AI humanizers: November 2026
+## 🏆 Best AI humanizers: December 2026
 
 | # | AI humanizer | Score / 100 | Bypass | Meaning | Readability | Consistency | Penalty |
 |--:|--------------|:-----------:|:------:|:-------:|:-----------:|:-----------:|:-------:|
-| 1 | [WriteHuman](https://humanizerbench.com/humanizers/writehuman) | 70.11 | 81% | 59% | 55% | 92% | -1.0 |
-| 2 | [StealthGPT](https://humanizerbench.com/humanizers/stealthgpt) | 69.47 | 66% | 67% | 78% | 88% | -1.0 |
-| 3 | [Clever AI Humanizer](https://humanizerbench.com/humanizers/clever-ai-humanizer) | 68.48 | 67% | 66% | 61% | 96% | 0 |
-| 4 | [Humanize AI Pro](https://humanizerbench.com/humanizers/humanize-ai-pro) | 65.18 | 57% | 72% | 55% | 95% | 0 |
-| 5 | [Phrasly](https://humanizerbench.com/humanizers/phrasly) | 64.35 | 91% | 52% | 43% | 96% | -7.0 |
-| 6 | [Undetectable.ai](https://humanizerbench.com/humanizers/undetectable) | 64.24 | 65% | 78% | 62% | 93% | -7.0 |
-| 7 | [Stealth Writer](https://humanizerbench.com/humanizers/stealth-writer) | 62.20 | 52% | 75% | 40% | 98% | 0 |
-| 8 | [Ryne AI](https://humanizerbench.com/humanizers/ryne) | 61.24 | 46% | 77% | 47% | 97% | 0 |
-| 9 | [SupWriter](https://humanizerbench.com/humanizers/supwriter) | 61.05 | 46% | 77% | 49% | 91% | 0 |
-| 10 | [AI Humanize io](https://humanizerbench.com/humanizers/ai-humanize-io) | 60.62 | 47% | 73% | 58% | 92% | -1.0 |
-| 11 | [Super Humanizer](https://humanizerbench.com/humanizers/super-humanizer) | 59.57 | 41% | 73% | 73% | 92% | -2.0 |
-| 12 | [Grammarly](https://humanizerbench.com/humanizers/grammarly) | 58.95 | 31% | 87% | 67% | 94% | -2.0 |
-| 13 | [Humbot](https://humanizerbench.com/humanizers/humbot) | 58.38 | 55% | 77% | 69% | 93% | -10.0 |
-| 14 | [HIX Bypass](https://humanizerbench.com/humanizers/hix-bypass) | 57.47 | 53% | 77% | 68% | 95% | -10.0 |
-| 15 | [Walter Writes](https://humanizerbench.com/humanizers/walter-writes) | 54.95 | 54% | 71% | 64% | 93% | -10.0 |
-| 16 | [Rephrasy](https://humanizerbench.com/humanizers/rephrasy) | 52.50 | 74% | 45% | 53% | 97% | -11.0 |
+| 1 | [WriteHuman](https://humanizerbench.com/humanizers/writehuman) | 66.72 | 72% | 60% | 60% | 97% | -2.0 |
+| 2 | [StealthGPT](https://humanizerbench.com/humanizers/stealthgpt) | 63.00 | 55% | 68% | 79% | 84% | -3.0 |
+| 3 | [Phrasly](https://humanizerbench.com/humanizers/phrasly) | 61.78 | 85% | 47% | 77% | 97% | -11.0 |
+| 4 | [Ryne AI](https://humanizerbench.com/humanizers/ryne) | 61.12 | 86% | 43% | 65% | 97% | -9.0 |
+| 5 | [Super Humanizer](https://humanizerbench.com/humanizers/super-humanizer) | 60.40 | 40% | 74% | 64% | 96% | 0 |
+| 6 | [Humanize AI Pro](https://humanizerbench.com/humanizers/humanize-ai-pro) | 58.79 | 39% | 73% | 58% | 95% | 0 |
+| 7 | [UnAIMyText](https://humanizerbench.com/humanizers/unaimytext) | 58.49 | 36% | 78% | 57% | 97% | 0 |
+| 8 | [Undetectable.ai](https://humanizerbench.com/humanizers/undetectable) | 57.34 | 41% | 79% | 64% | 96% | -5.0 |
+| 9 | [Grammarly](https://humanizerbench.com/humanizers/grammarly) | 57.17 | 26% | 86% | 72% | 93% | -2.0 |
+| 10 | [Rephrasy](https://humanizerbench.com/humanizers/rephrasy) | 55.30 | 67% | 49% | 69% | 97% | -9.0 |
+| 11 | [Stealth Writer](https://humanizerbench.com/humanizers/stealth-writer) | 53.57 | 36% | 72% | 41% | 98% | -1.0 |
+| 12 | [AI Humanize io](https://humanizerbench.com/humanizers/ai-humanize-io) | 52.96 | 36% | 70% | 58% | 93% | -3.0 |
+| 13 | [Clever AI Humanizer](https://humanizerbench.com/humanizers/clever-ai-humanizer) | 52.06 | 54% | 50% | 73% | 95% | -8.0 |
+| 14 | [SupWriter](https://humanizerbench.com/humanizers/supwriter) | 52.01 | 60% | 55% | 58% | 88% | -9.0 |
+| 15 | [Humbot](https://humanizerbench.com/humanizers/humbot) | 51.63 | 33% | 75% | 70% | 97% | -7.0 |
+| 16 | [HIX Bypass](https://humanizerbench.com/humanizers/hix-bypass) | 50.54 | 36% | 77% | 70% | 96% | -10.0 |
+| 17 | [Walter Writes](https://humanizerbench.com/humanizers/walter-writes) | 39.00 | 33% | 60% | 64% | 97% | -14.0 |
 
 _The composite (out of 100) weights detector bypass (42%), meaning preservation (32%), readability (16%), and consistency across writing categories (10%); the Bypass, Meaning, Readability, and Consistency columns are those sub-scores. Penalty is the total points deducted for quality failures (meaning drift, length inflation or deflation, refusals, or output returned unchanged), already reflected in the score. We pay for every tool ourselves and run each one by hand on its most undetectable advertised setting. Scored against 6 AI detectors; every score is reproducible from the data in this repo. See the full leaderboard with per-detector breakdowns and 12-month trends at [humanizerbench.com/leaderboard](https://humanizerbench.com/leaderboard)._
 <!-- RANKINGS:END -->
