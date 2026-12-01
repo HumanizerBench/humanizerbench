@@ -6,6 +6,18 @@ with the rationale from the admin-side change log.
 
 ---
 
+## December 2026 (published 2026-12-01)
+
+No methodology, scoring, or prompt-set changes since the previous cycle.
+
+- Current version stamps:
+  - `methodology_version`: 1.3.0
+  - `scoring_version`: 1.4.0
+  - `prompt_set_version`: 1.0.0
+📦 [Transparency bundle](data/cycles/December 2026/)
+
+---
+
 ## November 2026 (published 2026-11-01)
 
 No methodology, scoring, or prompt-set changes since the previous cycle.

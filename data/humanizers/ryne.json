@@ -2,6 +2,27 @@
   "slug": "ryne",
   "points": [
     {
+      "cycle": "December 2026",
+      "composite": 61.12,
+      "bypass_rate": 0.8608,
+      "detector_breakdown": {
+        "gptzero": 0.9595,
+        "pangram": 1,
+        "winston": 0.9999,
+        "zerogpt": 0.3088,
+        "copyleaks": 1,
+        "originality": 0.8967
+      },
+      "category_breakdown": {
+        "blog_post": 0.847,
+        "news_article": 0.8482,
+        "academic_essay": 0.8642,
+        "marketing_copy": 0.85,
+        "discussion_board": 0.825,
+        "application_essay": 0.9062
+      }
+    },
+    {
       "cycle": "November 2026",
       "composite": 61.24,
       "bypass_rate": 0.4592,

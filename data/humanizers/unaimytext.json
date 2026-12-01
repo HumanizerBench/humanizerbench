@@ -1,0 +1,26 @@
+{
+  "slug": "unaimytext",
+  "points": [
+    {
+      "cycle": "December 2026",
+      "composite": 58.49,
+      "bypass_rate": 0.3558,
+      "detector_breakdown": {
+        "gptzero": 0.1778,
+        "pangram": 0.0333,
+        "winston": 0.9413,
+        "zerogpt": 0.0058,
+        "copyleaks": 0.8627,
+        "originality": 0.114
+      },
+      "category_breakdown": {
+        "blog_post": 0.355,
+        "news_article": 0.3429,
+        "academic_essay": 0.3718,
+        "marketing_copy": 0.3036,
+        "discussion_board": 0.4061,
+        "application_essay": 0.3742
+      }
+    }
+  ]
+}

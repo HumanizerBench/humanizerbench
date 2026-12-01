@@ -2,6 +2,27 @@
   "slug": "rephrasy",
   "points": [
     {
+      "cycle": "December 2026",
+      "composite": 55.3,
+      "bypass_rate": 0.6652,
+      "detector_breakdown": {
+        "gptzero": 0.7036,
+        "pangram": 0.814,
+        "winston": 0.9983,
+        "zerogpt": 0.0463,
+        "copyleaks": 1,
+        "originality": 0.429
+      },
+      "category_breakdown": {
+        "blog_post": 0.6426,
+        "news_article": 0.6428,
+        "academic_essay": 0.65,
+        "marketing_copy": 0.673,
+        "discussion_board": 0.7218,
+        "application_essay": 0.6782
+      }
+    },
+    {
       "cycle": "November 2026",
       "composite": 52.5,
       "bypass_rate": 0.7388,

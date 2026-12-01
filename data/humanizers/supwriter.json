@@ -2,6 +2,27 @@
   "slug": "supwriter",
   "points": [
     {
+      "cycle": "December 2026",
+      "composite": 52.01,
+      "bypass_rate": 0.6044,
+      "detector_breakdown": {
+        "gptzero": 0.4991,
+        "pangram": 0.5667,
+        "winston": 0.9777,
+        "zerogpt": 0.13,
+        "copyleaks": 0.9333,
+        "originality": 0.52
+      },
+      "category_breakdown": {
+        "blog_post": 0.6543,
+        "news_article": 0.6805,
+        "academic_essay": 0.5147,
+        "marketing_copy": 0.592,
+        "discussion_board": 0.8249,
+        "application_essay": 0.5085
+      }
+    },
+    {
       "cycle": "November 2026",
       "composite": 61.05,
       "bypass_rate": 0.462,
