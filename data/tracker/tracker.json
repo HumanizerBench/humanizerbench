@@ -1,0 +1,1203 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-23T20:36:03.418Z",
+  "detectors": [
+    {
+      "slug": "gptzero",
+      "check": "texts",
+      "last_checked": "2026-12-23",
+      "version": "5.0b (2026-11-04-base)",
+      "state": "steady",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-17",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-18",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-19",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-20",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-21",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-22",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-23",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        }
+      ]
+    },
+    {
+      "slug": "originality",
+      "check": "texts",
+      "last_checked": "2026-12-23",
+      "version": "model-5.0",
+      "state": "steady",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "compared": 34,
+          "newly_caught": 1,
+          "newly_passed": 1,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-17",
+          "compared": 34,
+          "newly_caught": 1,
+          "newly_passed": 1,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": true
+        },
+        {
+          "date": "2026-12-18",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-19",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-20",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-21",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-22",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-23",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
+        }
+      ]
+    },
+    {
+      "slug": "copyleaks",
+      "check": "texts",
+      "last_checked": "2026-12-23",
+      "version": "v11.0",
+      "state": "steady",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-17",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-18",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-19",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-20",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-21",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-22",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-23",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        }
+      ]
+    },
+    {
+      "slug": "winston",
+      "check": "texts",
+      "last_checked": "2026-12-23",
+      "version": "5.3",
+      "state": "steady",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "compared": 34,
+          "newly_caught": 1,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": true
+        },
+        {
+          "date": "2026-12-17",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-18",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-19",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-20",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-21",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-22",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-23",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        }
+      ]
+    },
+    {
+      "slug": "zerogpt",
+      "check": "texts",
+      "last_checked": "2026-12-23",
+      "version": null,
+      "state": "steady",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-17",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-18",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-19",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-20",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-21",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-22",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-23",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        }
+      ]
+    },
+    {
+      "slug": "pangram",
+      "check": "version",
+      "last_checked": "2026-12-23",
+      "version": "pangram-4.2",
+      "state": "steady",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-17",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-18",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-19",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-20",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-21",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-22",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-23",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "detector": "pangram",
+      "detected_on": "2026-12-23",
+      "confirmed_on": "2026-12-23",
+      "old_version": "pangram-4.1",
+      "new_version": "pangram-4.2",
+      "results_moved": true,
+      "humanized_before": {
+        "caught": 335,
+        "total": 500
+      },
+      "humanized_after": {
+        "caught": 324,
+        "total": 500
+      },
+      "human_before": null,
+      "human_after": null,
+      "by_humanizer": [
+        {
+          "slug": "ai-humanize-io",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "clever-ai-humanizer",
+          "before": {
+            "caught": 22,
+            "total": 30
+          },
+          "after": {
+            "caught": 20,
+            "total": 30
+          }
+        },
+        {
+          "slug": "grammarly",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "hix-bypass",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "humanize-ai-pro",
+          "before": {
+            "caught": 28,
+            "total": 30
+          },
+          "after": {
+            "caught": 26,
+            "total": 30
+          }
+        },
+        {
+          "slug": "humbot",
+          "before": {
+            "caught": 20,
+            "total": 20
+          },
+          "after": {
+            "caught": 20,
+            "total": 20
+          }
+        },
+        {
+          "slug": "phrasly",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "rephrasy",
+          "before": {
+            "caught": 6,
+            "total": 30
+          },
+          "after": {
+            "caught": 3,
+            "total": 30
+          }
+        },
+        {
+          "slug": "ryne",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "stealth-writer",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "stealthgpt",
+          "before": {
+            "caught": 6,
+            "total": 30
+          },
+          "after": {
+            "caught": 7,
+            "total": 30
+          }
+        },
+        {
+          "slug": "super-humanizer",
+          "before": {
+            "caught": 27,
+            "total": 30
+          },
+          "after": {
+            "caught": 23,
+            "total": 30
+          }
+        },
+        {
+          "slug": "supwriter",
+          "before": {
+            "caught": 13,
+            "total": 30
+          },
+          "after": {
+            "caught": 13,
+            "total": 30
+          }
+        },
+        {
+          "slug": "unaimytext",
+          "before": {
+            "caught": 29,
+            "total": 30
+          },
+          "after": {
+            "caught": 29,
+            "total": 30
+          }
+        },
+        {
+          "slug": "undetectable",
+          "before": {
+            "caught": 29,
+            "total": 30
+          },
+          "after": {
+            "caught": 29,
+            "total": 30
+          }
+        },
+        {
+          "slug": "walter-writes",
+          "before": {
+            "caught": 29,
+            "total": 30
+          },
+          "after": {
+            "caught": 29,
+            "total": 30
+          }
+        },
+        {
+          "slug": "writehuman",
+          "before": {
+            "caught": 6,
+            "total": 30
+          },
+          "after": {
+            "caught": 5,
+            "total": 30
+          }
+        }
+      ],
+      "note": null,
+      "source": null
+    },
+    {
+      "detector": "originality",
+      "detected_on": "2026-12-16",
+      "confirmed_on": "2026-12-17",
+      "old_version": "model-5.0",
+      "new_version": "model-5.0",
+      "results_moved": true,
+      "humanized_before": {
+        "caught": 378,
+        "total": 500
+      },
+      "humanized_after": {
+        "caught": 390,
+        "total": 500
+      },
+      "human_before": null,
+      "human_after": null,
+      "by_humanizer": [
+        {
+          "slug": "ai-humanize-io",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "clever-ai-humanizer",
+          "before": {
+            "caught": 28,
+            "total": 30
+          },
+          "after": {
+            "caught": 29,
+            "total": 30
+          }
+        },
+        {
+          "slug": "grammarly",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "hix-bypass",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "humanize-ai-pro",
+          "before": {
+            "caught": 23,
+            "total": 30
+          },
+          "after": {
+            "caught": 25,
+            "total": 30
+          }
+        },
+        {
+          "slug": "humbot",
+          "before": {
+            "caught": 20,
+            "total": 20
+          },
+          "after": {
+            "caught": 20,
+            "total": 20
+          }
+        },
+        {
+          "slug": "phrasly",
+          "before": {
+            "caught": 2,
+            "total": 30
+          },
+          "after": {
+            "caught": 2,
+            "total": 30
+          }
+        },
+        {
+          "slug": "rephrasy",
+          "before": {
+            "caught": 19,
+            "total": 30
+          },
+          "after": {
+            "caught": 23,
+            "total": 30
+          }
+        },
+        {
+          "slug": "ryne",
+          "before": {
+            "caught": 2,
+            "total": 30
+          },
+          "after": {
+            "caught": 4,
+            "total": 30
+          }
+        },
+        {
+          "slug": "stealth-writer",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "stealthgpt",
+          "before": {
+            "caught": 21,
+            "total": 30
+          },
+          "after": {
+            "caught": 21,
+            "total": 30
+          }
+        },
+        {
+          "slug": "super-humanizer",
+          "before": {
+            "caught": 28,
+            "total": 30
+          },
+          "after": {
+            "caught": 28,
+            "total": 30
+          }
+        },
+        {
+          "slug": "supwriter",
+          "before": {
+            "caught": 15,
+            "total": 30
+          },
+          "after": {
+            "caught": 15,
+            "total": 30
+          }
+        },
+        {
+          "slug": "unaimytext",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "undetectable",
+          "before": {
+            "caught": 28,
+            "total": 30
+          },
+          "after": {
+            "caught": 28,
+            "total": 30
+          }
+        },
+        {
+          "slug": "walter-writes",
+          "before": {
+            "caught": 30,
+            "total": 30
+          },
+          "after": {
+            "caught": 30,
+            "total": 30
+          }
+        },
+        {
+          "slug": "writehuman",
+          "before": {
+            "caught": 12,
+            "total": 30
+          },
+          "after": {
+            "caught": 15,
+            "total": 30
+          }
+        }
+      ],
+      "note": null,
+      "source": null
+    },
+    {
+      "detector": "winston",
+      "detected_on": "2026-12-16",
+      "confirmed_on": "2026-12-16",
+      "old_version": "5.2",
+      "new_version": "5.3",
+      "results_moved": true,
+      "humanized_before": {
+        "caught": 16,
+        "total": 500
+      },
+      "humanized_after": {
+        "caught": 31,
+        "total": 500
+      },
+      "human_before": null,
+      "human_after": null,
+      "by_humanizer": [
+        {
+          "slug": "ai-humanize-io",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "clever-ai-humanizer",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "grammarly",
+          "before": {
+            "caught": 5,
+            "total": 30
+          },
+          "after": {
+            "caught": 16,
+            "total": 30
+          }
+        },
+        {
+          "slug": "hix-bypass",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "humanize-ai-pro",
+          "before": {
+            "caught": 1,
+            "total": 30
+          },
+          "after": {
+            "caught": 2,
+            "total": 30
+          }
+        },
+        {
+          "slug": "humbot",
+          "before": {
+            "caught": 0,
+            "total": 20
+          },
+          "after": {
+            "caught": 1,
+            "total": 20
+          }
+        },
+        {
+          "slug": "phrasly",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "rephrasy",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "ryne",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "stealth-writer",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "stealthgpt",
+          "before": {
+            "caught": 4,
+            "total": 30
+          },
+          "after": {
+            "caught": 3,
+            "total": 30
+          }
+        },
+        {
+          "slug": "super-humanizer",
+          "before": {
+            "caught": 4,
+            "total": 30
+          },
+          "after": {
+            "caught": 5,
+            "total": 30
+          }
+        },
+        {
+          "slug": "supwriter",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 1,
+            "total": 30
+          }
+        },
+        {
+          "slug": "unaimytext",
+          "before": {
+            "caught": 1,
+            "total": 30
+          },
+          "after": {
+            "caught": 3,
+            "total": 30
+          }
+        },
+        {
+          "slug": "undetectable",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "walter-writes",
+          "before": {
+            "caught": 1,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        },
+        {
+          "slug": "writehuman",
+          "before": {
+            "caught": 0,
+            "total": 30
+          },
+          "after": {
+            "caught": 0,
+            "total": 30
+          }
+        }
+      ],
+      "note": null,
+      "source": null
+    }
+  ],
+  "test_sets": [
+    {
+      "cycle": "December 2026",
+      "in_use_from": "2026-12-16",
+      "in_use_to": null,
+      "commitment": "dfa1df96f6b67eb83dfcae1a4f40b7181e9d371ed8d05e2bca9d1d7f961fa890",
+      "humanized_texts": 34,
+      "human_texts": 0
+    }
+  ]
+}
