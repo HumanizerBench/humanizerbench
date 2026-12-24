@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T14:09:26.219Z",
+  "generated_at": "2026-12-24T16:10:20.472Z",
   "detectors": [
     {
       "slug": "gptzero",
@@ -547,7 +547,7 @@
       "check": "version",
       "last_checked": "2026-12-24",
       "version": "pangram-4.2",
-      "state": "checking",
+      "state": "steady",
       "history": [
         {
           "date": "2026-12-16",
