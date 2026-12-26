@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T14:04:01.896Z",
+  "generated_at": "2026-12-26T14:03:12.225Z",
   "detectors": [
     {
       "slug": "gptzero",
       "check": "texts",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "version": "5.0b (2026-11-04-base)",
       "state": "steady",
       "history": [
@@ -118,13 +118,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-26",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "originality",
       "check": "texts",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "version": "model-5.0",
       "state": "steady",
       "history": [
@@ -237,13 +248,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-26",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "copyleaks",
       "check": "texts",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "version": "v11.0",
       "state": "steady",
       "history": [
@@ -356,13 +378,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-26",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "winston",
       "check": "texts",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "version": "5.3",
       "state": "steady",
       "history": [
@@ -467,6 +500,17 @@
         },
         {
           "date": "2026-12-25",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-26",
           "compared": 34,
           "newly_caught": 0,
           "newly_passed": 0,
@@ -600,7 +644,7 @@
     {
       "slug": "pangram",
       "check": "version",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-26",
       "version": "pangram-4.2",
       "state": "steady",
       "history": [
@@ -670,6 +714,22 @@
         },
         {
           "date": "2026-12-24",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-25",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-26",
           "compared": 0,
           "newly_caught": 0,
           "newly_passed": 0,
@@ -887,7 +947,10 @@
         }
       ],
       "note": null,
-      "source": null
+      "source": {
+        "label": "Pangram blog",
+        "href": "https://www.pangram.com/blog"
+      }
     },
     {
       "detector": "originality",
