@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T14:03:12.225Z",
+  "generated_at": "2026-12-26T16:30:56.048Z",
   "detectors": [
     {
       "slug": "gptzero",
@@ -525,7 +525,7 @@
     {
       "slug": "zerogpt",
       "check": "texts",
-      "last_checked": "2026-12-25",
+      "last_checked": "2026-12-26",
       "version": null,
       "state": "steady",
       "history": [
@@ -630,6 +630,17 @@
         },
         {
           "date": "2026-12-25",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-26",
           "compared": 34,
           "newly_caught": 0,
           "newly_passed": 0,
