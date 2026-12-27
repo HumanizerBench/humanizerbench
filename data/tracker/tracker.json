@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T16:30:56.048Z",
+  "generated_at": "2026-12-27T14:03:47.292Z",
   "detectors": [
     {
       "slug": "gptzero",
       "check": "texts",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "version": "5.0b (2026-11-04-base)",
       "state": "steady",
       "history": [
@@ -129,13 +129,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-27",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "originality",
       "check": "texts",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "version": "model-5.0",
       "state": "steady",
       "history": [
@@ -259,13 +270,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-27",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "copyleaks",
       "check": "texts",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "version": "v11.0",
       "state": "steady",
       "history": [
@@ -389,13 +411,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-27",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "winston",
       "check": "texts",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "version": "5.3",
       "state": "steady",
       "history": [
@@ -519,13 +552,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-27",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "zerogpt",
       "check": "texts",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "version": null,
       "state": "steady",
       "history": [
@@ -641,6 +685,17 @@
         },
         {
           "date": "2026-12-26",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-27",
           "compared": 34,
           "newly_caught": 0,
           "newly_passed": 0,
