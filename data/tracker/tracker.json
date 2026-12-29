@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T14:03:33.139Z",
+  "generated_at": "2026-12-29T15:50:55.583Z",
   "detectors": [
     {
       "slug": "gptzero",
       "check": "texts",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-29",
       "version": "5.0b (2026-11-04-base)",
       "state": "steady",
       "history": [
@@ -132,6 +132,17 @@
         },
         {
           "date": "2026-12-27",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 34
+          },
+          "alarm": false
+        },
+        {
+          "date": "2026-12-29",
           "compared": 34,
           "newly_caught": 0,
           "newly_passed": 0,
