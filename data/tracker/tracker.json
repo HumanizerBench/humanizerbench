@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T14:03:51.502Z",
+  "generated_at": "2026-12-29T14:03:33.139Z",
   "detectors": [
     {
       "slug": "gptzero",
@@ -146,7 +146,7 @@
     {
       "slug": "originality",
       "check": "texts",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-29",
       "version": "model-5.0",
       "state": "steady",
       "history": [
@@ -292,13 +292,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-29",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 25,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "copyleaks",
       "check": "texts",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-29",
       "version": "v11.0",
       "state": "steady",
       "history": [
@@ -444,13 +455,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-29",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "winston",
       "check": "texts",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-29",
       "version": "5.3",
       "state": "steady",
       "history": [
@@ -596,13 +618,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-29",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 2,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "zerogpt",
       "check": "texts",
-      "last_checked": "2026-12-28",
+      "last_checked": "2026-12-29",
       "version": null,
       "state": "steady",
       "history": [
@@ -748,13 +781,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2026-12-29",
+          "compared": 34,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 32,
+            "total": 34
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "pangram",
       "check": "version",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-29",
       "version": "pangram-4.2",
       "state": "steady",
       "history": [
@@ -848,6 +892,22 @@
         },
         {
           "date": "2026-12-27",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-28",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2026-12-29",
           "compared": 0,
           "newly_caught": 0,
           "newly_passed": 0,
