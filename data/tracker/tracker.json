@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T14:03:49.141Z",
+  "generated_at": "2027-01-01T14:04:42.263Z",
   "detectors": [
     {
       "slug": "gptzero",
       "check": "texts",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "version": "5.0b (2026-11-04-base)",
       "state": "steady",
       "history": [
@@ -173,13 +173,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2027-01-01",
+          "compared": 42,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 20,
+            "total": 42
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "originality",
       "check": "texts",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "version": "model-5.0",
       "state": "steady",
       "history": [
@@ -358,13 +369,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2027-01-01",
+          "compared": 42,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 27,
+            "total": 42
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "copyleaks",
       "check": "texts",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "version": "v11.0",
       "state": "steady",
       "history": [
@@ -543,13 +565,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2027-01-01",
+          "compared": 42,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 6,
+            "total": 42
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "winston",
       "check": "texts",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "version": "5.3",
       "state": "steady",
       "history": [
@@ -728,13 +761,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2027-01-01",
+          "compared": 42,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 6,
+            "total": 42
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "zerogpt",
       "check": "texts",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "version": null,
       "state": "steady",
       "history": [
@@ -913,13 +957,24 @@
             "total": 34
           },
           "alarm": false
+        },
+        {
+          "date": "2027-01-01",
+          "compared": 42,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": {
+            "caught": 36,
+            "total": 42
+          },
+          "alarm": false
         }
       ]
     },
     {
       "slug": "pangram",
       "check": "version",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "version": "pangram-4.2",
       "state": "steady",
       "history": [
@@ -1045,6 +1100,14 @@
         },
         {
           "date": "2026-12-31",
+          "compared": 0,
+          "newly_caught": 0,
+          "newly_passed": 0,
+          "humanized": null,
+          "alarm": false
+        },
+        {
+          "date": "2027-01-01",
           "compared": 0,
           "newly_caught": 0,
           "newly_passed": 0,
@@ -1688,12 +1751,58 @@
   ],
   "test_sets": [
     {
+      "cycle": "January 2027",
+      "in_use_from": "2027-01-01",
+      "in_use_to": null,
+      "commitment": "2ae39634701a057067f84d462b0a8134ea1f47050d1bad2653a98461dfe31eb6",
+      "humanized_texts": 42,
+      "human_texts": 0
+    },
+    {
       "cycle": "December 2026",
       "in_use_from": "2026-12-16",
-      "in_use_to": null,
+      "in_use_to": "2027-01-01",
       "commitment": "dfa1df96f6b67eb83dfcae1a4f40b7181e9d371ed8d05e2bca9d1d7f961fa890",
       "humanized_texts": 34,
-      "human_texts": 0
+      "human_texts": 0,
+      "seed": "9be12c2dcf307e65c02b902cbf50d9c7",
+      "test_ids": [
+        "0f141a1b-d3b5-4069-942e-dfe2d4ba0ac7",
+        "21b6007c-564d-43f5-9e27-4288412ee62f",
+        "30670148-082d-490f-8d24-9307ed8e7010",
+        "31884be0-3e53-44c8-81af-c5074219dc11",
+        "32b36333-0f22-47c1-ad9f-8ae1481b7e6e",
+        "34e429c6-e47a-4493-bbab-577d6263b76e",
+        "39806608-d238-485c-b9d1-b0fb1b4a174a",
+        "3a0d384c-7edd-401a-acef-405bd6d2c0d2",
+        "4898461a-915f-40eb-8c0f-17ea7e9de2d5",
+        "491d9b31-be22-42a5-9c7c-df783551df30",
+        "4b10b037-920a-4049-be56-0b8577717a5d",
+        "655bf106-b1f0-4347-9beb-c7c105178fbc",
+        "694312de-744a-4930-a8b8-c22a72851407",
+        "764ab3c6-61f7-4581-89cc-108d3246f8d6",
+        "7bc08054-3f21-47f0-90d7-4199e9e72d61",
+        "7deb4bfd-cbd6-41c5-a0b9-2fc2563f9fd1",
+        "866715e6-d3ed-4f46-90ac-6c02ec9b2631",
+        "8a7f1d63-778f-47b5-867f-dff7dd50958c",
+        "8ae3d08a-7d9c-4184-bd73-e48c36eb094f",
+        "91d8c6e7-8338-43cf-82d3-87ebacebe38e",
+        "93832086-8775-4865-8f92-782282a89183",
+        "9a238361-3331-48a5-8fdd-cc539205598c",
+        "9adca0ce-ec6f-4cc8-89f9-ba498f7d78ed",
+        "9bb4e495-fdf8-44c8-bd0c-6eaf0c3299cd",
+        "af4bf293-8c5a-4f89-8f76-90efb26bf83e",
+        "b7cb9577-3da5-4689-8f77-307597931ef9",
+        "b8167386-b0fd-4d68-87aa-9f9e42d45a38",
+        "cfe4bd3d-3c1d-4fa3-9283-4e41b73c38f3",
+        "d4cd8ea8-5eb2-4eb3-9fdd-1b6f23909c92",
+        "d5838e09-ce62-4512-8345-71c11fccbee3",
+        "d6d2acb6-bcbd-4a3c-982e-cd7a4c47e435",
+        "ddfc43de-8764-46c0-9522-39a47c46e582",
+        "e6e70ddc-95d3-4812-adca-17311a1d5e0e",
+        "fc7bad4c-536e-4d3b-a4d8-9c8e4aa7a1d8"
+      ],
+      "human_text_hashes": []
     }
   ]
 }
