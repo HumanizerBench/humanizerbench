@@ -1,0 +1,22 @@
+{
+  "cycle": "January 2027",
+  "counts": {
+    "samples": 30,
+    "tests": 630,
+    "detector_scores": 3720,
+    "humanizers": 21,
+    "detectors": 7
+  },
+  "files": {
+    "leaderboard.json": "b914ede00894f8519ca46f86e92ae435a02c35152a9d205153ace43a89a1cb7f",
+    "nonce.txt": "e583cd14be6fc43f3cd55ae81274154fd548d7e3f532073e48be5f822f446a14",
+    "prompts.json": "338f8a6cd8b24e3fb274aa30d7abc44151b85575d5b265b15fb0a596f6909b8d",
+    "templates.json": "e91a125140ce2d8b1ca725985fbdf14d817de7e784280e615ac352a4b28f7ee6",
+    "banks.json": "8ab62270f2d644034af184dc2908affe384edc762729ff4cdae90bc8d1b43963",
+    "select-placeholders.js": "f8bae5461a7c6c1a7315c2a17e4eb85eabeddbe9d0c17502dc5e4a04d9c9d80f",
+    "samples.json": "bef6913cfe99d85c34ded233455731b511cbfd5f5cdbb7b0c4ea0d470bf71486",
+    "tests.json": "75cddf0cafdc23be9cca94b9488580ea1bbd08f9e81e3490045bfde8105c2a19",
+    "detector-scores.json": "189215eca2d19e74dc33b9f1e33ec9e763eaf106acd25f9f06eceaaf7863e125",
+    "scoring.js": "1c66fd55211cfd91db0d9b0b1276dae3b2cb9dab0e4e7083db8a1bce2bdc3b76"
+  }
+}

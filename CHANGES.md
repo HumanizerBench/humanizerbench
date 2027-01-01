@@ -6,6 +6,62 @@ with the rationale from the admin-side change log.
 
 ---
 
+## January 2027 (published 2027-01-01)
+
+**Changed since previous cycle:**
+
+- **Methodology** (`methodology_version`): 1.3.0 → 1.4.0
+  Meaning preservation now combines a Claude Sonnet 5.5 answer-key check with a
+  deterministic hard-fact guard instead of embedding cosine similarity. Sonnet 5.5
+  extracts each source text's key points and critical specifics once, then grades
+  each rewrite on weighted recall (key points weighted twice as heavily as minor
+  specifics), unsupported or contradicting claims (with a 1.25× length guard so
+  natural paraphrasing is never penalized while padding still loses credit), and
+  factual distortions. A deterministic check runs alongside it to verify numbers,
+  dates, URLs, emails, code tokens, proper nouns, and polarity without penalizing
+  browser copy-paste formatting differences.
+
+  Readability is upgraded to Claude Sonnet 5.5 and now grades both standalone
+  writing fluency (70%) and source-aligned register and tone preservation (15%),
+  paired with a deterministic presentation and hygiene check (15%) that catches
+  collapsed structure, broken numbered lists, and obvious humanizer artifacts
+  while remaining agnostic to Markdown symbols stripped during browser copy-paste.
+  Length-ratio penalty bounds are tightened symmetrically from 0.6×–1.4× to
+  0.7×–1.3× (outputs shorter than 0.7× or longer than 1.3× the source word count
+  receive the −1 per-occurrence penalty, capped at −10) to discourage padding and
+  truncation as bypass tactics. Top-level composite weights (42% bypass, 32%
+  meaning, 16% readability, 10% consistency) and penalty caps are unchanged.
+
+- **Scoring** (`scoring_version`): 1.4.0 → 1.5.0
+  Meaning preservation uses the v4 answer-key + deterministic FactGuard formula
+  (`scoring/meaning-v4.ts`) and readability uses v2 fluency + register +
+  presentation/hygiene (`scoring/readability-v2.ts`), both backed by Claude
+  Sonnet 5.5. Each test's judge sub-scores (`meaning_recall`, `meaning_precision`,
+  `meaning_altered_rate`, `readability_fluency`, `readability_register`) are
+  published in `tests.json` and combined deterministically inside the cycle's
+  frozen `scoring.js` so `npm run verify` replays every score without model calls.
+  The severe-meaning-drift penalty (−1 per text, capped at −10) now fires when a
+  test's Meaning v4 score falls below 0.432, and the symmetric length-inflation /
+  length-deflation thresholds are tightened to 1.3× and 0.7× (from 1.4× and 0.6×).
+  Earlier cycles keep their recorded `meaning_method`, `readability_method`, and
+  frozen `scoring.js`.
+
+- **Prompt set** (`prompt_set_version`): 1.0.0 → 1.1.0
+  Refreshed the active source generators to the everyday model in each lab's own
+  app at the end of December 2026 (GPT-6.2 Sol, Claude Sonnet 5.6, and
+  Gemini Helium) and rebalanced the 10-prompt library across all seven
+  benchmark categories — restoring workplace email (`business_email`) and adding
+  a student course reflection (`course_reflection` under `academic_essay`) in
+  place of redundant marketing/blog double-ups (`listicle_blog` and
+  `product_desc`). Word-count targets were balanced across 220–380 words and
+  plain-prose formatting was specified for non-blog genres so Markdown appears
+  only where realistic, keeping the corpus at 30 samples per cycle. Five templates
+  were also reworded so they read as natural English whichever topic is filled in.
+
+📦 [Transparency bundle](data/cycles/January 2027/)
+
+---
+
 ## December 2026 (published 2026-12-01)
 
 No methodology, scoring, or prompt-set changes since the previous cycle.

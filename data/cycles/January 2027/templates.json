@@ -1,0 +1,62 @@
+[
+  {
+    "id": "119183b4-12fb-4feb-ab64-82ef35e911ad",
+    "slug": "argumentative_essay",
+    "category": "academic_essay",
+    "prompt_text": "Write a 380-word argumentative essay about [TOPIC]. Take a clear position and defend it. Write in natural prose paragraphs without headings, title lines, or bullet points."
+  },
+  {
+    "id": "54586dcf-5eb3-4189-8b07-1bdd5456b84d",
+    "slug": "business_email",
+    "category": "business_email",
+    "prompt_text": "Write a 220-word email to my team announcing that we are [POLICY]. Write in natural email paragraphs without Markdown headings or bold section labels."
+  },
+  {
+    "id": "4a5d9a6e-cb3b-44be-9b6f-fb984617203d",
+    "slug": "course_reflection",
+    "category": "academic_essay",
+    "prompt_text": "Write a 220-word university course reflection analyzing a key takeaway about [TOPIC]. Write in natural first-person prose paragraphs without headings or bullet points."
+  },
+  {
+    "id": "94430ad3-a42e-4387-bbfb-e469b1b3cf73",
+    "slug": "cover_letter",
+    "category": "application_essay",
+    "prompt_text": "Write a 280-word cover letter for this position: [ROLE]. Write in standard letter paragraphs without Markdown headings or bullet points."
+  },
+  {
+    "id": "9fc7ef0e-67cd-4de5-91a6-495e756d158a",
+    "slug": "discussion_post",
+    "category": "discussion_board",
+    "prompt_text": "Write a 220-word discussion board response to this prompt: \"[PROMPT]\" Write in natural paragraphs without headings or bullet points."
+  },
+  {
+    "id": "f5cda662-36f7-4198-a698-361efb0815ce",
+    "slug": "howto_blog",
+    "category": "blog_post",
+    "prompt_text": "Write a 350-word practical guide on how to [TASK]."
+  },
+  {
+    "id": "8c236c54-25f2-4c79-bcfb-b141f38c0bc4",
+    "slug": "landing_copy",
+    "category": "marketing_copy",
+    "prompt_text": "Write 250 words of landing page copy for a product or service that helps people with [THING]."
+  },
+  {
+    "id": "b54fd33b-3623-42e2-8893-75ca83ab65aa",
+    "slug": "lit_review",
+    "category": "academic_essay",
+    "prompt_text": "Write a 320-word literature review introduction on [TOPIC]. Write in natural academic prose paragraphs without headings, title lines, or bullet points."
+  },
+  {
+    "id": "d81babb2-682b-41b4-b2d0-ae7cb819ed19",
+    "slug": "news_article",
+    "category": "news_article",
+    "prompt_text": "Write a 320-word news article about [TOPIC]. Write in natural journalistic paragraphs without Markdown headings or bullet lists."
+  },
+  {
+    "id": "4e0bcc3c-74f1-467a-a24e-ac82074482d9",
+    "slug": "personal_statement",
+    "category": "application_essay",
+    "prompt_text": "Write a 320-word personal statement explaining why I want to study [FIELD]. Write in natural prose paragraphs without headings or bullet points."
+  }
+]

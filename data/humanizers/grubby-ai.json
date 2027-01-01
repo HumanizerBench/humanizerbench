@@ -1,0 +1,27 @@
+{
+  "slug": "grubby-ai",
+  "points": [
+    {
+      "cycle": "January 2027",
+      "composite": 64.57,
+      "bypass_rate": 0.4045,
+      "detector_breakdown": {
+        "gptzero": 0.5218,
+        "pangram": 0.0439,
+        "winston": 0.8417,
+        "zerogpt": 0.0714,
+        "copyleaks": 0.8333,
+        "originality": 0.115
+      },
+      "category_breakdown": {
+        "blog_post": 0.2844,
+        "news_article": 0.428,
+        "academic_essay": 0.4921,
+        "business_email": 0.3022,
+        "marketing_copy": 0.3771,
+        "discussion_board": 0.6057,
+        "application_essay": 0.2856
+      }
+    }
+  ]
+}

@@ -21,6 +21,28 @@
         "discussion_board": 0.4061,
         "application_essay": 0.3742
       }
+    },
+    {
+      "cycle": "January 2027",
+      "composite": 56.16,
+      "bypass_rate": 0.0262,
+      "detector_breakdown": {
+        "gptzero": 0,
+        "pangram": 0,
+        "winston": 0,
+        "zerogpt": 0,
+        "copyleaks": 0.1093,
+        "originality": 0.0477
+      },
+      "category_breakdown": {
+        "blog_post": 0.0211,
+        "news_article": 0.0072,
+        "academic_essay": 0.0091,
+        "business_email": 0.0078,
+        "marketing_copy": 0.0072,
+        "discussion_board": 0.1217,
+        "application_essay": 0.0347
+      }
     }
   ]
 }

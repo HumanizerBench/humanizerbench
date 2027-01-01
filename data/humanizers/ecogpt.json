@@ -1,0 +1,27 @@
+{
+  "slug": "ecogpt",
+  "points": [
+    {
+      "cycle": "January 2027",
+      "composite": 70.5,
+      "bypass_rate": 0.6437,
+      "detector_breakdown": {
+        "gptzero": 0.7228,
+        "pangram": 0.7183,
+        "winston": 0.879,
+        "zerogpt": 0.1992,
+        "copyleaks": 0.8667,
+        "originality": 0.476
+      },
+      "category_breakdown": {
+        "blog_post": 0.681,
+        "news_article": 0.7312,
+        "academic_essay": 0.7933,
+        "business_email": 0.3005,
+        "marketing_copy": 0.5973,
+        "discussion_board": 0.7559,
+        "application_essay": 0.4955
+      }
+    }
+  ]
+}
